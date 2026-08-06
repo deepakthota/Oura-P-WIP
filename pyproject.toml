@@ -1,5 +1,5 @@
 [project]
-name = "centered-backend"
+name = "Oura-P-WIP-Backend"
 version = "0.1.0"
 description = "Privacy-first wellness intelligence backend"
 requires-python = ">=3.12,<3.13"
